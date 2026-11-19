@@ -1,0 +1,25 @@
+﻿<Window x:Class="WPF_ParticipantRegistration.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WPF_ParticipantRegistration"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+
+    <StackPanel Margin="24" MaxWidth="360">
+        <TextBlock Text="Registrera deltagare"
+               FontSize="22" FontWeight="Bold"/>
+        <TextBlock Text="Namn" Margin="0,16,0,4"/>
+        <TextBox x:Name="NameTextBox"/>
+        <TextBlock Text="Nivå" Margin="0,12,0,4"/>
+        <ComboBox x:Name="LevelComboBox" SelectedIndex="0">
+            <ComboBoxItem Content="Nybörjare"/>
+            <ComboBoxItem Content="Erfaren"/>
+        </ComboBox>
+        <CheckBox x:Name="MemberCheckBox"
+              Content="Redan medlem" Margin="0,12,0,0"/>
+        <Button Content="Registrera" Click="Register_Click"
+            Margin="0,16,0,0"/>
+    </StackPanel>
+</Window>
