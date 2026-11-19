@@ -1,8 +1,6 @@
-# WPF – Dag 2: Deltagarregistrering
+# WPF – Deltagarregistrering
 
 Ett enkelt WPF-projekt som demonstrerar hur vi bygger ett formulär med **XAML och C#** och hanterar användarens inmatning genom **code-behind**.
-
-Projektet är ett facit till dag 2 i kursen **Windows applikationsutveckling** hos Systementor AB.
 
 ## Funktioner
 
